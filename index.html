@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#09030d" />
+  <title>Minglab so‘z bilan — men seni sevaman</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="stars" id="stars"></div>
+  <div class="code-intro" id="codeIntro">
+    <div class="minimal-intro">
+      <button class="start-button" id="startButton">Mo‘jizani boshlaymiz <span>✦</span></button>
+    </div>
+  </div>
+
+  <main class="experience" id="experience" aria-hidden="true">
+    <header class="topbar">
+      <div class="brand"><span class="brand-mark">✿</span> for you</div>
+      <nav class="stages" aria-label="Gul bosqichlari">
+        <button class="stage active" data-stage="0">g‘uncha</button>
+        <button class="stage" data-stage="1">poya</button>
+        <button class="stage" data-stage="2">gullash</button>
+        <button class="stage" data-stage="3">o‘qish</button>
+        <button class="stage" data-stage="4">sevgi</button>
+      </nav>
+      <button class="sound-toggle" id="soundToggle" title="Musiqa yoqish/o‘chirish">♫ <span>ovoz</span></button>
+    </header>
+
+    <section class="scene">
+      <div class="ambient-glow"></div>
+      <div class="water">
+        <div class="water-rings"></div>
+        <div class="lily lily-one"></div>
+        <div class="lily lily-two"></div>
+        <div class="lily lily-three"></div>
+        <div class="lily lily-four"></div>
+      </div>
+      <div class="lotus-wrap" id="lotusWrap">
+        <div class="lotus" id="lotus">
+          <div class="stem"></div>
+          <div class="bloom-spin">
+            <div class="petals outer">
+              <i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i>
+            </div>
+            <div class="petals middle">
+              <i></i><i></i><i></i><i></i><i></i><i></i>
+            </div>
+            <div class="petals inner">
+              <i></i><i></i><i></i><i></i><i></i>
+            </div>
+            <div class="lotus-heart"><span>✧</span></div>
+          </div>
+        </div>
+      </div>
+      <div class="floating-word" id="floatingWord">사랑해</div>
+      <div class="particle-field" id="particles"></div>
+      <div class="counter"><strong id="loveCount">11,347</strong><span>hislar</span><b>64</b><span>yurak urishi</span></div>
+    </section>
+
+    <section class="message-area">
+      <p class="eyebrow" id="eyebrow">bitta lotus · faqat kod</p>
+      <h1 id="mainTitle">Minglab so‘z bilan<br>“men seni sevaman”</h1>
+      <p class="subtitle" id="subtitle">Har bir yaproq — aytilmagan bir tuyg‘u.</p>
+      <div class="language-line" id="languageLine">
+        <span id="languageWordUzbek">Men seni sevaman</span>
+      </div>
+      <div class="final-message" id="finalMessage" aria-live="polite"></div>
+      <button class="reveal-love" id="revealLove" type="button">Oxirgi xabarni ochish ✦</button>
+    </section>
+
+    <footer><span>made with <b>♥</b></span><span>bir oz sehr, ko‘p mehr</span></footer>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
